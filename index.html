@@ -1,0 +1,321 @@
+<!-- 
+ For Lab 5, students are required to complete two pages using Bootstrap.
+
+Requirements:
+
+Home Page
+
+Navigation Bar - Active Class
+
+Carousel with at least 3 images, each of them appropriately sized
+
+Tooltip
+
+Progress Bars
+
+Footer
+
+Second Page
+
+Navigation Bar - Active Class
+
+Hero Image
+
+Footer
+
+
+Grading
+
+Home Page
+
+Navigation bar - Active Class - 1 Mark 
+
+Carousel with 4 images  - 5 Marks
+
+Tooltip - 1 Mark
+
+Progress Bar - 1 Mark
+
+
+Second Page
+
+Navigation Bar - Active Class - 1 Mark
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchMLB Live</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Local stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-center">
+<header>
+    <!-- Navigation Bar - Active Class -->
+    <nav class="navbar bg-primary p-0">
+        <div class="container-fluid p-0">
+            <div class="d-flex align-items-center" style="margin:0; padding: 0; width: 50%;">
+                <img class="m-3" src="images/image-1.png" alt="mlb-logo" height="40px">
+                <h2 href="" class="navbar-brand text-light m-3">WatchMLB Live</h2>
+            </div>
+            <button class="navbar-toggler m-3 border-info btn-shadow-info mt-2 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-expanded="false" style="padding:0; margin: 0;">
+                <img src="images/image-2.png" alt="mlb-logo-2" width="70px" >
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav p-0">
+                    <a href="#" class="nav-link active p-0 bg-info" aria-current="page">
+                    <li class="nav-item d-flex p-2 align-items-center">
+                        Home
+                        <img class="active m-2" src="images/baseball.png" alt="baseball" width="25px">
+                    </li>
+                    </a>
+                    <a href="watch-live.html" class="nav-link active p-0 bg-info" aria-current="page">
+                    <li class="nav-item d-flex p-2 align-items-center">
+                        Watch Live
+                    </li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+    
+<!-- Carousel - 4 Images, Appropriately Sized -->
+<section>
+    <h2 class="text-light text-center m-4">Highlights</h2>
+<div class="carousel-wrapper">
+  <div id="home-carousel" class="carousel slide" data-bs-ride="carousel">
+    <ol class="carousel-indicators" style="list-style: none;">
+      <li data-bs-target="#home-carousel" data-bs-slide-to="0" class="active"></li>
+      <li data-bs-target="#home-carousel" data-bs-slide-to="1"></li>
+      <li data-bs-target="#home-carousel" data-bs-slide-to="2"></li>
+      <li data-bs-target="#home-carousel" data-bs-slide-to="3"></li>
+      <li data-bs-target="#home-carousel" data-bs-slide-to="4"></li>
+    </ol>
+<div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="d-block w-100" src="images/carousel/carousel-1.jpg" alt="First slide">
+        <div class="carousel-caption d-none d-md-block">
+          <h4>💥 Freeman Walks It Off!</h4>
+          <p>The clutch gene is real! Watch the moment Freddie Freeman sent the crowd home happy with a game-ending blast.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="images/carousel/carousel-2.jpg" alt="Second slide">
+        <div class="carousel-caption d-none d-md-block">
+          <h4>🔥 Yesavage Takes Down Sho-Time</h4>
+          <p>A moment for the highlight reel: The rookie delivers a stunning strikeout against the one and only Shohei Ohtani.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="images/carousel/carousel-3.webp" alt="Third slide">
+        <div class="carousel-caption d-none d-md-block">
+          <h4>👑 The Guerreros: A Legacy of Power</h4>
+          <p>From father to son, celebrate the history and immense talent of Vlad Jr. and his Hall of Fame dad, Vlad Sr.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="images/carousel/carousel-4.webp" alt="Fourth slide">
+        <div class="carousel-caption d-none d-md-block">
+          <h4>Papi Meets the Grand Slam Kid</h4>
+          <p>After clearing the bases, Barger gets some priceless advice (and laughs!) from the legendary David 'Big Papi' Ortiz.</p>
+        </div>
+      </div>
+     <div class="carousel-item">
+        <img class="d-block w-100" src="images/carousel/carousel-5.jpg" alt="Fourth slide">
+        <div class="carousel-caption d-none d-md-block">
+          <h4>💙 Varsho Makes a Memory</h4>
+          <p>Daulton Varsho stops the game for a heartwarming moment, making one young fan's stadium visit a dream come true.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#home-carousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#home-carousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+</section>
+
+<!-- Main Content -->
+<main class="text-center">
+    <h1 class="text-center text-light m-4">MLB Postseason</h1>
+    <div class="container-fluid text-center">
+        <div class="container-fluid mb-3">
+                <div class="game-card">
+            <h2 class="game-title">Blue Jays vs Dodgers</h2>
+            <div class="game-meta">
+                <p>Today, 8:00 p.m.</p>
+            </div>
+
+            <div class="teams-container">
+                <div class="team">
+                    <img src="images/blue-jays.svg">
+                    <div class="team-name">Toronto Blue Jays</div>
+                </div>
+                
+                <div class="vs-text">vs.</div>
+                
+                <div class="team">
+                    <img src="images/dodgers.png">
+                    <div class="team-name">Los Angeles Dodgers</div>
+                </div>
+            </div>
+
+            <div class="series-info d-flex justify-content-center align-items-center">
+                <p class="m-0">TOR Leads (3-2) against LAD</p>
+            </div>
+
+            <div class="game-preview">
+                <div class="preview-header">
+                    <div class="preview-title">Game preview</div>
+                    <div>
+                        <img src="images/blue-jays.svg">
+                        <img src="images/dodgers.png">
+                    </div>
+                </div>
+
+                <div class="upcoming-games">
+                    <div class="upcoming-game">
+                        <div class="upcoming-game-title">Game 6 (TOR leads 3 - 2)</div>
+                        <div class="upcoming-team">
+                            <img src="images/blue-jays.svg">
+                            <div class="upcoming-team-name">Blue Jays</div>
+                        </div>
+                        <div class="upcoming-team">
+                            <img src="images/dodgers.png">
+                            <div class="upcoming-team-name">Dodgers</div>
+                        </div>
+                        <div class="upcoming-time">Fri, Oct 31<br>8:00 p.m.</div>
+                    </div>
+
+                    <div class="upcoming-game">
+                        <div class="upcoming-game-title">Game 7 (TOR leads 3 - 2)</div>
+                        <div class="upcoming-team">
+                            <img src="images/dodgers.png">
+                            <div class="upcoming-team-name">Dodgers</div>
+                        </div>
+                        <div class="upcoming-team">
+                            <img src="images/blue-jays.svg">
+                            <div class="upcoming-team-name">Blue Jays</div>
+                        </div>
+                        <div class="upcoming-time">Sat, Nov 1<br>8:00 p.m.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <a href="watch-live.html"><button type="button" class="btn btn-outline-info" id="tooltipBtn" data-bs-toggle="tooltip" 
+        data-bs-placement="top" title="Click here to move to next page" data-bs-custom-class="custom-tooltip">
+        Watch Live
+    </button> </a>
+    <style>
+    .custom-tooltip {
+         --bs-tooltip-bg: #0d6efd;
+        --bs-tooltip-color: #fff;
+        --bs-tooltip-opacity: 1;
+         font-weight: 500;
+    }
+    </style>
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+    
+</main>
+
+<!-- Progress Bars -->
+<section class="text-center d-flex justify-content-between">
+  <h1 class="mt-4 mb-4">Blue Jays vs. Dodgers — Game Stats</h1>
+  <div class="container">
+
+    <h5 class="text-start mt-3 mb-1">Blue Jays Win Probability</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-primary" role="progressbar" style="width: 68%" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+        68%
+      </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Dodgers Win Probability</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-info text-dark" role="progressbar" style="width: 32%" aria-valuenow="32" aria-valuemin="0" aria-valuemax="100">
+        32%
+      </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Blue Jays Batting Average (Tonight)</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-primary" role="progressbar" style="width: 42%" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100">
+        .284 AVG
+      </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Dodgers Batting Average (Tonight)</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-info text-dark" role="progressbar" style="width: 29%" aria-valuenow="29" aria-valuemin="0" aria-valuemax="100">
+        .216 AVG
+      </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Home Runs Hit (Blue Jays)</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-primary" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+        3 HRs
+      </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Home Runs Hit (Dodgers)</h5>
+    <div class="progress mb-3">
+    <div class="progress-bar progress-bar-striped bg-info text-dark" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+         2 HRs
+    </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Strikeouts Thrown (Yesavage)</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-primary" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+        12 Ks
+      </div>
+    </div>
+
+    <h5 class="text-start mt-3 mb-1">Crowd Noise Level (Post-Freeman HR)</h5>
+    <div class="progress mb-3">
+      <div class="progress-bar progress-bar-striped bg-info  text-dark fw-bold" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+        110 dB — Stadium ERUPTED 🔥
+      </div>
+    </div>
+  </div>
+    <a href="https://www.statmuse.com/mlb/ask/dodgers-record-vs-blue-jays"><button class="btn btn-outline-info mt-4 mb-5" style="width: 120px; margin: 0 auto;">
+        More Stats
+    </button></a>
+</section>
+
+<!-- Footer -->
+<div class="d-flex p-0 mt-4 justify-content-center w-100 align-items-center" id="footer-container"> 
+    <footer class="mt-2 p-0"> 
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+            <li class="nav-item">
+                <a href="#" class="px-2 text-body-primary">Home</a>
+            </li> 
+            <li class="nav-item">
+                <a href="watch-live.html" class="px-2 text-body-primary">Watch Live</a>
+            </li> 
+        </ul> 
+        <p class="text-center text-info">© 2025 WatchMLB Live</p> 
+    </footer> 
+</div>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
